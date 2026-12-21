@@ -32,7 +32,7 @@ Send me your Netlify address and I'll add this line to your site's `index.html` 
 Upload the updated `index.html` to GitHub as usual.
 
 ## Step 5: Test on your live site
-Ask about pricing, a community you serve, something it shouldn't know ("What's your cancellation policy?"), and an off-topic question. It should answer from your site and send unknown things to you and Kathy.
+Ask about pricing, a community you serve, something it shouldn't know ("How much insurance coverage do you carry?"), and an off-topic question. It should answer from your site and send unknown things to you and Kathy.
 
 ## Good to know
 - **Changing what it says:** edit the text inside `SYSTEM_PROMPT` in `chat.mjs` (pricing, areas, rules), commit to GitHub, and Netlify redeploys on its own. Update it whenever your pricing changes.
